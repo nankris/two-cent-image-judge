@@ -6,7 +6,7 @@ A *question* is {"name","instructions","criteria": {option: description|None}}.
 
 Local arms: Ollama System One decision models (d1, d1-omni), Ollama chat VLM (qwen3-vl) with
 enum-constrained output + first-token logprobs.  Paid arms are implemented but HARD-GATED:
-they refuse to send anything unless ALLOW_PAID_CALLS == "yes-approved-by-hari" AND the key is set.
+they refuse to send anything unless ALLOW_PAID_CALLS == "yes-paid-calls-approved" AND the key is set.
 """
 from __future__ import annotations
 import base64, io, json, math, os, time, hashlib
@@ -17,7 +17,7 @@ from PIL import Image
 OLLAMA = os.getenv("OLLAMA_URL", "http://127.0.0.1:11535")
 NUM_THREAD = int(os.getenv("VDEC_THREADS", "4"))
 MAX_SIDE = int(os.getenv("VDEC_MAX_SIDE", "512"))
-PAID_GATE = "yes-approved-by-hari"
+PAID_GATE = "yes-paid-calls-approved"
 
 
 def load_png_bytes(path_or_img, max_side=MAX_SIDE) -> bytes:

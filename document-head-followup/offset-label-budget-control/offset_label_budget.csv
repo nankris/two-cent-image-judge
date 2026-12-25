@@ -1,0 +1,6 @@
+setup,labels,macro_f1,probe_minus_setup
+Unchanged zero-shot,0,0.510,—
+Label offsets,160,0.609 (0.599–0.619),"15.2 [11.7, 18.8]"
+Label offsets,320,0.608 (0.603–0.615),"15.2 [11.6, 18.8]"
+Label offsets,480,0.609 (0.603–0.615),"15.2 [11.6, 18.8]"
+Trained probe,800 (+400 to pick regularization),0.760,0

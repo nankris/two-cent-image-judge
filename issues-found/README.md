@@ -8,3 +8,6 @@
 | [04-paid-arms-not-run.md](04-paid-arms-not-run.md) | paid baselines gated, cost estimates only | not run; free models only |
 | [05-label-order-bug.md](05-label-order-bug.md) | train/cal + DiT used official RVL-CDIP class order, test used alphabetical | fixed; reproduction path hardened |
 | [06-frozen-core-and-validity-accounting.md](06-frozen-core-and-validity-accounting.md) | live-run sample drift and retry double-counting | fixed; verdicts unchanged |
+| [07-document-followup-reproduction-limits.md](07-document-followup-reproduction-limits.md) | missing historical scans and embeddings | saved-output reproduction provided; fresh inference unresolved |
+| [08-document-confidence-and-analysis-scope.md](08-document-confidence-and-analysis-scope.md) | token confidence proxy, retrospective subsets, invalid-input rejection | bounded follow-up experiments and narrower claims |
+| [15-document-offset-supervision-budget.md](15-document-offset-supervision-budget.md) | offset vs probe label budgets; number audit outcome | control complete; gap persists at 480 labels |

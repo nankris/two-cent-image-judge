@@ -1,0 +1,12 @@
+{
+  "independent_sklearn_f1_and_log_loss": "pass for every reported arm and partition",
+  "input_hashes_unchanged": true,
+  "subtitle_characters": 174,
+  "image_references_verified": [
+    "document_core.png",
+    "document_ablation.png",
+    "document_routing.png"
+  ],
+  "png_visual_inspection": "all three tables legible without clipping",
+  "review_line_limit": "pass"
+}

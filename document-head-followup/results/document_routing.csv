@@ -1,0 +1,6 @@
+Probe confidence policy,Result
+Cutoff chosen on core,0.758
+Core accepted / correct,91 / 82
+Remaining pages accepted,283 / 480 (59.0%)
+Accepted accuracy,"91.9% [88.1, 94.5]"
+Blank/noise controls accepted,6 / 6

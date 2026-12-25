@@ -82,3 +82,9 @@ The primary analysis is frozen to the balanced 10-per-class core (n=160; Qwen n=
 Headline macro-F1: d1 0.606 [0.527, 0.664], Qwen 0.598 [0.524, 0.661], SigLIP zero-shot 0.436 [0.364, 0.499], SigLIP probe 0.735 [0.669, 0.796], DiT 0.919 [0.874, 0.957], and d1-omni 0.048 [0.023, 0.074].
 
 See [`RESULTS.md`](RESULTS.md) for the full results, figures, limitations, and reproduction command, and [`results/REVIEW.md`](results/REVIEW.md) for the statistical and integrity audit. The review found and fixed two non-blocking reproducibility/reporting problems: stale train/cal label text plus an unfrozen live sample/retry denominator. Neither changed a verdict.
+
+## Follow-up: what training changes in document classification
+
+`document-head-followup/` ([folder](document-head-followup/)) adds saved-output CPU checks: a 480-page remainder check, a class-offset versus temperature ablation, a frozen confidence-cutoff transfer test, and a label-budget-matched offset control. The frozen rules are in [PLAN.md](PLAN.md); limits are recorded in [issues-found/](issues-found/).
+
+Related studies in this series: [pixel-flip contrast pairs](https://github.com/nankris/pixel-flip-document-scans), [screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper), and [typographic injection](https://github.com/nankris/typographic-injection).
